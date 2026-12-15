@@ -5,67 +5,79 @@
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=7B61FF&center=true&vCenter=true&width=600&lines=Hi+there,+I'm+a+Vibe+Coder+✨;Crafting+Aesthetic+UI+and+UX;Designing+PostgreSQL+Databases;AI+and+DS+Student+at+CTAE" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=700&size=28&pause=1200&color=FF3246&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Anup+Narayan+Ojha;UI%2FUX+Designer+%26+C%2B%2B+Developer;Design+Systems+%C2%B7+Figma+%C2%B7+DSA;CSE+(AI+%26+DS)+Undergrad+at+CTAE" alt="Typing SVG" />
 </div>
 
 <p align="center">
-  Bridging the gap between pixel-perfect design and robust backend architecture. When I'm not studying AI & DS, I'm turning coffee into aesthetic, high-performing web applications.
+  Building <b>logic-driven interfaces &amp; scalable design systems</b> — combining <b>UI/UX design</b> with <b>C++ &amp; Data Structures</b> to craft clean, user-focused products.
 </p>
 
 <div align="center">
+  <a href="https://anupnarayan.me/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-FF3246?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/anupnarayanojha/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.behance.net/anupnarayanojha" target="_blank">
+    <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" />
+  </a>
+  <a href="https://dribbble.com/anuplynn88" target="_blank">
+    <img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble" />
+  </a>
+  <a href="https://x.com/IIronPusle" target="_blank">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
   <a href="mailto:anuplynn88@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/DarkCoder03">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</div>
-
----
-
-### ✦ The Vibe Stack ✦
-
-**Design & Front-End Architecture**
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-</p>
-
-**Data & Back-End Engines**
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-</p>
-
----
-
-### ✦ Currently Crafting ✦
-
-* 🎓 **CTAE Campus Forum:** Building a Reddit-style community platform to connect students across campus.
-* 🧠 **ThoughtStream:** Developing a dynamic, full-stack application focused on seamless user interaction.
-* 📱 **Connect Campus:** Bridging communication gaps with a custom cross-platform mobile app.
-* 📈 **WorldQuant Alphas:** Writing and deploying quantitative trading algorithms for AIAC 2025.
-
----
-
-### ✦ GitHub Aesthetics & Analytics ✦
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DarkCoder03&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarkCoder03&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" alt="Top Languages" />
 </div>
 
 <br/>
 
+---
+
+<br/>
+
+### `01` Selected Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://behance.net/mausam-2.0">Mausam 2.0 ↗</a></h3>
+      <p>Complete UX audit and monochrome dark-mode redesign of India's IMD weather app, simplifying a 16-item hidden drawer into a 4-tab navigation system.</p>
+      <p><kbd>Figma</kbd> <kbd>UX Audit</kbd> <kbd>Design System</kbd></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/aniketmishr/cure-cub">Cure-Cub ↗</a> <sup><code>1st Place Hackathon</code></sup></h3>
+      <p>End-to-end calming UI and prototyping for an AI-integrated mental wellness Android app with journaling, mood mini-games, and relaxation resources.</p>
+      <p><kbd>UI/UX</kbd> <kbd>Prototyping</kbd> <kbd>Android</kbd></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DarkCoder03/locomind">Locomind ↗</a></h3>
+      <p>Custom Glassmorphism mobile UI for a geofenced smart alarm and live weather assistant with high-contrast, full-screen alarm states.</p>
+      <p><kbd>UI/UX</kbd> <kbd>Flutter</kbd> <kbd>Dart</kbd></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DarkCoder03/ThoughtStream">ThoughtStream ↗</a></h3>
+      <p>Clean social discussion web app with nested threaded replies, live like counters, and relational PostgreSQL schemas.</p>
+      <p><kbd>PostgreSQL</kbd> <kbd>Node.js</kbd> <kbd>UI Design</kbd></p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### `02` Tech Stack
+
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DarkCoder03&theme=tokyo-night&bg_color=0D1117&hide_border=true" width="100%" alt="Activity Graph" />
+  <img src="https://skillicons.dev/icons?i=cpp,figma,dart,flutter,py,js,html,css,postgres,nodejs,git,linux&perline=6&theme=dark" alt="Tech Stack" />
 </div>
 
 <br/>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7B61FF&height=100&section=footer" width="100%" />
-</div>
+<p align="center">
+  <sub>Udaipur, Rajasthan, India · Open to UI/UX Design &amp; Software Engineering roles</sub>
+</p>
