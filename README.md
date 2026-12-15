@@ -81,3 +81,11 @@
 <p align="center">
   <sub>Udaipur, Rajasthan, India · Open to UI/UX Design &amp; Software Engineering roles</sub>
 </p>
+
+<br/>
+
+### `03` Terminal
+
+<div align="center">
+  <img src="./terminal.svg" width="100%" alt="Anup Terminal Profile" />
+</div>
